@@ -41,6 +41,24 @@ It should make complex information easier to explore, create a better way of und
 
 ---
 
+# Signature Intelligent Systems
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/AYRTON%20SENNA-F1%20INTELLIGENT%20SYSTEM-E10600?style=for-the-badge&logoColor=white" alt="Ayrton Senna F1 Intelligent System"/>
+
+<img src="https://img.shields.io/badge/MICHAEL%20SCHUMACHER-F1%20INTELLIGENT%20SYSTEM-E10600?style=for-the-badge&logoColor=white" alt="Michael Schumacher F1 Intelligent System"/>
+
+</p>
+
+Two of the projects that are particularly meaningful to me, built around the careers, achievements, performances, and historical journeys of two of Formula One's most influential drivers.
+
+**[Explore Ayrton Senna →](https://urstrulyghc-5.github.io/ayrton-senna-performance-intelligence/)**
+
+**[Explore Michael Schumacher →](https://urstrulyghc-5.github.io/michael-schumacher-f1-performance-intelligence-dashboard/)**
+
+---
+
 # Selected Work
 
 ## 01 · Investment Banking Intelligence
@@ -79,25 +97,35 @@ An exploration of the evolving FinTech ecosystem, connecting financial services,
 
 ---
 
-## 04 · Michael Schumacher Era
+## 04 · Ayrton Senna — F1 Intelligent System
 
-A Formula 1 intelligence experience centred on the **Michael Schumacher era**, exploring championships, race performance, statistics, competition, and the historical significance of one of motorsport's most dominant periods.
+One of my most special projects to date.
+
+An interactive **Formula One Intelligent System** dedicated to Ayrton Senna, exploring his journey across Formula One through his **career, teams, races, championships, victories, qualifying performances, statistics, rivalries, milestones, and historical legacy**.
+
+The system brings together the different dimensions of Senna's Formula One journey into one interactive experience, allowing his career to be explored beyond individual statistics.
 
 <p>
-<a href="https://urstrulyghc-5.github.io/michael-schumacher-f1-performance-intelligence-dashboard/">
-<img src="https://img.shields.io/badge/LIVE%20EXPERIENCE-Explore%20Dashboard-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Michael Schumacher Live Experience"/>
+<img src="https://img.shields.io/badge/FORMULA%201-INTELLIGENT%20SYSTEM-E10600?style=for-the-badge&logoColor=white" alt="Formula One Intelligent System"/>
+<a href="https://urstrulyghc-5.github.io/ayrton-senna-performance-intelligence/">
+<img src="https://img.shields.io/badge/LIVE%20EXPERIENCE-Explore%20System-E10600?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ayrton Senna Live Experience"/>
 </a>
 </p>
 
 ---
 
-## 05 · Ayrton Senna
+## 05 · Michael Schumacher — F1 Intelligent System
 
-An interactive experience dedicated to **Ayrton Senna**, with a particular focus on his McLaren-Honda era, performance, statistics, competition, and the story behind one of Formula 1's most influential drivers.
+One of my most special projects to date.
+
+An interactive **Formula One Intelligent System** dedicated to Michael Schumacher, exploring his Formula One journey through his **career, teams, championships, victories, race performances, qualifying records, statistics, milestones, rivalries, and historical significance**.
+
+The system brings together the different dimensions of Schumacher's career into a single interactive experience, creating a deeper way to explore one of Formula One's most significant eras.
 
 <p>
-<a href="https://urstrulyghc-5.github.io/ayrton-senna-performance-intelligence/">
-<img src="https://img.shields.io/badge/LIVE%20EXPERIENCE-Explore%20Dashboard-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ayrton Senna Live Experience"/>
+<img src="https://img.shields.io/badge/FORMULA%201-INTELLIGENT%20SYSTEM-E10600?style=for-the-badge&logoColor=white" alt="Formula One Intelligent System"/>
+<a href="https://urstrulyghc-5.github.io/michael-schumacher-f1-performance-intelligence-dashboard/">
+<img src="https://img.shields.io/badge/LIVE%20EXPERIENCE-Explore%20System-E10600?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Michael Schumacher Live Experience"/>
 </a>
 </p>
 
@@ -176,8 +204,8 @@ The objective remains the same:
 | [Investment Banking Intelligence](https://urstrulyghc-5.github.io/investment-banking-intelligence-dashboard/) | Investment Banking | [Explore →](https://urstrulyghc-5.github.io/investment-banking-intelligence-dashboard/) |
 | [Mergers & Acquisitions Intelligence](https://urstrulyghc-5.github.io/mergers-acquisitions-interactive-dashboard/) | Corporate Finance | [Explore →](https://urstrulyghc-5.github.io/mergers-acquisitions-interactive-dashboard/) |
 | [Orbit FinTech Intelligence](https://urstrulyghc-5.github.io/orbit-fintech-dashboard/) | FinTech | [Explore →](https://urstrulyghc-5.github.io/orbit-fintech-dashboard/) |
-| [Michael Schumacher Era](https://urstrulyghc-5.github.io/michael-schumacher-f1-performance-intelligence-dashboard/) | Formula 1 | [Explore →](https://urstrulyghc-5.github.io/michael-schumacher-f1-performance-intelligence-dashboard/) |
-| [Ayrton Senna](https://urstrulyghc-5.github.io/ayrton-senna-performance-intelligence/) | Formula 1 | [Explore →](https://urstrulyghc-5.github.io/ayrton-senna-performance-intelligence/) |
+| [Ayrton Senna F1 Intelligent System](https://urstrulyghc-5.github.io/ayrton-senna-performance-intelligence/) | Formula 1 | [Explore →](https://urstrulyghc-5.github.io/ayrton-senna-performance-intelligence/) |
+| [Michael Schumacher F1 Intelligent System](https://urstrulyghc-5.github.io/michael-schumacher-f1-performance-intelligence-dashboard/) | Formula 1 | [Explore →](https://urstrulyghc-5.github.io/michael-schumacher-f1-performance-intelligence-dashboard/) |
 | [AI Market Intelligence](https://urstrulyghc-5.github.io/AI-Market-Intelligence-Dashboard-2026/) | Artificial Intelligence | [Explore →](https://urstrulyghc-5.github.io/AI-Market-Intelligence-Dashboard-2026/) |
 | [Aerospace Intelligence](https://urstrulyghc-5.github.io/interactive-3d-military-aircraft-comparison-dashboard/) | Aerospace | [Explore →](https://urstrulyghc-5.github.io/interactive-3d-military-aircraft-comparison-dashboard/) |
 | [Market Performance Intelligence](https://urstrulyghc-5.github.io/Demystifying-The-Market-Performance/) | Market Analytics | [Explore →](https://urstrulyghc-5.github.io/Demystifying-The-Market-Performance/) |
